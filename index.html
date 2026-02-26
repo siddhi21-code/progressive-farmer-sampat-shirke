@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>प्रगतशील शेतकरी - संपत शिर्के</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Baloo 2', cursive;
+scroll-behavior:smooth;
+}
+body{background:#f4f4f4;}
+nav{
+background:#0a5c2d;
+padding:15px;
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+nav h2{color:white;}
+nav ul{list-style:none;display:flex;}
+nav ul li{margin:0 15px;}
+nav ul li a{color:white;text-decoration:none;font-weight:bold;}
+nav ul li a:hover{color:yellow;}
+
+#home{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600') no-repeat center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+padding-top:60px;
+}
+#home h1{
+font-size:52px;
+animation:slideDown 2s;
+text-shadow:3px 3px 10px black;
+}
+#home p{margin-top:20px;font-size:22px;}
+.btn{
+padding:12px 25px;
+background:yellow;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+margin-top:25px;
+display:inline-block;
+transition:0.3s;
+}
+.btn:hover{background:white;transform:scale(1.08);}
+
+section{padding:100px 20px;text-align:center;}
+section h2{margin-bottom:30px;color:#0a5c2d;font-size:34px;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.4s;
+padding:20px;
+text-align:left;
+}
+.card:hover{transform:translateY(-10px);}
+.card h3{color:#0a5c2d;margin-bottom:10px;}
+.card p{font-size:15px;}
+
+.about-list{
+text-align:left;
+max-width:1000px;
+margin:auto;
+columns:2;
+gap:40px;
+}
+.about-list li{margin-bottom:10px;}
+
+#contact{
+background:linear-gradient(135deg,#0a5c2d,#031b0f);
+color:white;
+}
+.contact-container{
+max-width:500px;
+margin:auto;
+background:white;
+color:black;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+.contact-buttons a{
+display:block;
+margin:15px 0;
+padding:12px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+.call-btn{background:#0a5c2d;color:white;}
+.whatsapp-btn{background:#25D366;color:white;}
+.call-btn:hover,.whatsapp-btn:hover{transform:scale(1.05);}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+@keyframes slideDown{
+from{opacity:0;transform:translateY(-50px);}
+to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>संपत शिर्के</h2>
+<ul>
+<li><a href="#home">मुख्यपृष्ठ</a></li>
+<li><a href="#about">आमच्याविषयी</a></li>
+<li><a href="#technology">तंत्रज्ञान</a></li>
+<li><a href="#crops">हंगामी पिके</a></li>
+<li><a href="#contact">संपर्क</a></li>
+</ul>
+</nav>
+
+<section id="home">
+<h1>प्रगतशील शेतकरी</h1>
+<p>आधुनिक तंत्रज्ञानासह प्रगतीशील व सेंद्रिय शेती</p>
+<a href="#crops" class="btn">उत्पन्न पिके पाहा</a>
+</section>
+
+<section id="about">
+<h2>आमच्याविषयी</h2>
+<ul class="about-list">
+<li>आधुनिक तंत्रज्ञानाचा वापर</li>
+<li>सेंद्रिय शेती पद्धती</li>
+<li>उच्च दर्जाचे बियाणे</li>
+<li>पाणी व्यवस्थापन</li>
+<li>माती परीक्षण</li>
+<li>नैसर्गिक खतांचा वापर</li>
+<li>रोग नियंत्रण</li>
+<li>कीड व्यवस्थापन</li>
+<li>उत्पादन वाढ धोरण</li>
+<li>बाजारपेठ नियोजन</li>
+</ul>
+</section>
+
+<section id="technology">
+<h2>आधुनिक शेती तंत्रज्ञान</h2>
+<div class="grid">
+<div class="card">
+<h3>ड्रिप सिंचन</h3>
+<p>
+• पाण्याची ५०% बचत<br>
+• खत व्यवस्थापन सोपे<br>
+• उत्पादनात वाढ<br>
+• खर्च कमी
+</p>
+</div>
+
+<div class="card">
+<h3>सेंद्रिय शेती</h3>
+<p>
+• रसायनमुक्त शेती<br>
+• नैसर्गिक खत वापर<br>
+• माती सुपीकता वाढ<br>
+• निरोगी अन्न
+</p>
+</div>
+</div>
+</section>
+
+<section id="crops">
+<h2>हंगामी उपलब्ध पिके</h2>
+<div class="grid">
+
+<div class="card">
+<h3>🧅 कांदा</h3>
+<p>
+• 90-120 दिवसांत तयार<br>
+• लाल व पांढरा प्रकार<br>
+• निर्यात दर्जा गुणवत्ता<br>
+• साठवण सुविधा उपलब्ध<br>
+• बाजारात मोठी मागणी<br><br>
+<b>ही पिके आमच्याकडे उपलब्ध आहेत.</b>
+</p>
+</div>
+
+<div class="card">
+<h3>🌾 गहू</h3>
+<p>
+• रब्बी हंगामातील पीक<br>
+• उच्च प्रथिनयुक्त<br>
+• 110-130 दिवसांत उत्पादन<br>
+• सेंद्रिय लागवड<br>
+• घाऊक विक्रीसाठी योग्य<br><br>
+<b>ही पिके आमच्याकडे उपलब्ध आहेत.</b>
+</p>
+</div>
+
+<div class="card">
+<h3>🌾 बाजरी</h3>
+<p>
+• कोरडवाहू भागासाठी योग्य<br>
+• पोषक तत्वांनी समृद्ध<br>
+• कमी पाण्यात उत्पादन<br>
+• आरोग्यदायी धान्य<br>
+• बाजारात मागणी<br><br>
+<b>ही पिके आमच्याकडे उपलब्ध आहेत.</b>
+</p>
+</div>
+
+<div class="card">
+<h3>🌾 ज्वारी</h3>
+<p>
+• उष्ण हवामानात चांगले उत्पादन<br>
+• फायबरयुक्त अन्नधान्य<br>
+• कमी खर्चात जास्त उत्पादन<br>
+• पशुखाद्यासाठी उपयुक्त<br>
+• स्थानिक बाजारात मागणी<br><br>
+<b>ही पिके आमच्याकडे उपलब्ध आहेत.</b>
+</p>
+</div>
+
+<div class="card">
+<h3>🌾 ऊस</h3>
+<p>
+• 10-12 महिन्यांचे पीक<br>
+• उच्च साखर प्रमाण<br>
+• ठिबक सिंचन वापर<br>
+• कारखान्यास थेट पुरवठा<br>
+• जास्त उत्पादन क्षमता<br><br>
+<b>ही पिके आमच्याकडे उपलब्ध आहेत.</b>
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>संपर्क करा</h2>
+<div class="contact-container">
+<p><b>👤 नाव:</b> संपत शिर्के</p>
+<p><b>📞 मोबाईल:</b> 9822281759</p>
+
+<div class="contact-buttons">
+<a href="tel:9822281759" class="call-btn">📞 थेट कॉल करा</a>
+<a href="https://wa.me/919822281759?text=नमस्कार,%20मला%20आपल्या%20शेती%20उत्पादनाबद्दल%20माहिती%20हवी%20आहे." target="_blank" class="whatsapp-btn">
+💬 WhatsApp मेसेज करा
+</a>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 प्रगतशील शेतकरी - संपत शिर्के
+</footer>
+
+</body>
+</html>
